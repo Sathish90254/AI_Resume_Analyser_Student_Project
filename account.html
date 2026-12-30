@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Account | ResumeLens</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Figtree:wght@400;600&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="app-shell">
+<header class="nav-deck">
+ <a class="brand-mark" href="upload.html">ResumeLens</a>
+ <nav class="nav-track">
+  <a href="upload.html">Upload resume</a><a href="report.html">Report</a><a href="history.html">History</a><a href="account.html">Account</a><a href="index.html">Log out</a>
+ </nav>
+</header>
+<main class="stage">
+<h1>Your account</h1>
+<form class="sheet form-grid form-split" data-next="account.html">
+ <label>Full name<input name="full_name"></label>
+ <label>Email<input type="email" name="email"></label>
+ <label>Current password<input type="password" name="old_password"></label>
+ <label>New password<input type="password" name="new_password" minlength="8"></label>
+ <button class="action-solid span-full">Save changes</button>
+</form>
+</main>
+<script src="js/app.js"></script>
+</body>
+</html>

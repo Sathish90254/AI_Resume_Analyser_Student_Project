@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>History | ResumeLens</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Figtree:wght@400;600&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="app-shell">
+<header class="nav-deck">
+ <a class="brand-mark" href="upload.html">ResumeLens</a>
+ <nav class="nav-track">
+  <a href="upload.html">Upload resume</a><a href="report.html">Report</a><a href="history.html">History</a><a href="account.html">Account</a><a href="index.html">Log out</a>
+ </nav>
+</header>
+<main class="stage">
+<h1>Report history</h1>
+<input class="search-field" type="search" placeholder="Search by file or role" aria-label="Search reports">
+<div class="sheet scroll-x">
+ <table class="history-table">
+  <thead><tr><th>Date</th><th>File</th><th>Target role</th><th>Score</th><th>Actions</th></tr></thead>
+  <tbody>
+   <tr><td>30 Dec 2026</td><td>resume_v3.pdf</td><td>Python Developer</td><td><b>72</b></td><td><a href="report.html">View</a> <button type="button" data-delete>Delete</button></td></tr>
+   <tr><td>22 Dec 2026</td><td>resume_v2.pdf</td><td>Python Developer</td><td><b>64</b></td><td><a href="report.html">View</a> <button type="button" data-delete>Delete</button></td></tr>
+   <tr><td>15 Dec 2026</td><td>resume_v1.pdf</td><td>Web Developer</td><td><b>51</b></td><td><a href="report.html">View</a> <button type="button" data-delete>Delete</button></td></tr>
+  </tbody>
+ </table>
+</div>
+</main>
+<script src="js/app.js"></script>
+</body>
+</html>

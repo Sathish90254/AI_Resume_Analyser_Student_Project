@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Report | ResumeLens</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Figtree:wght@400;600&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="app-shell">
+<header class="nav-deck">
+ <a class="brand-mark" href="upload.html">ResumeLens</a>
+ <nav class="nav-track">
+  <a href="upload.html">Upload resume</a><a href="report.html">Report</a><a href="history.html">History</a><a href="account.html">Account</a><a href="index.html">Log out</a>
+ </nav>
+</header>
+<main class="stage">
+<section class="score-banner">
+ <svg class="score-dial" viewBox="0 0 120 120" role="img" aria-label="Score 72 out of 100">
+  <circle class="dial-base" cx="60" cy="60" r="52"/>
+  <circle class="dial-fill" cx="60" cy="60" r="52" pathLength="100" stroke-dasharray="72 100" transform="rotate(-90 60 60)"/>
+  <text x="60" y="70">72</text>
+ </svg>
+ <div>
+  <h1>ATS friendly, with room to improve</h1>
+  <p>Sample report for a Python Developer resume, scored out of 100.</p>
+  <button class="action-light" type="button" data-print>Save as PDF</button>
+ </div>
+</section>
+<div class="report-grid">
+ <section class="sheet"><h2>Score breakdown</h2>
+  <label class="meter-row">Format and layout, 16 of 20<meter max="20" value="16"></meter></label>
+  <label class="meter-row">Keywords, 17 of 25<meter max="25" value="17"></meter></label>
+  <label class="meter-row">Skills match, 18 of 25<meter max="25" value="18"></meter></label>
+  <label class="meter-row">Experience and projects, 14 of 20<meter max="20" value="14"></meter></label>
+  <label class="meter-row">Spelling and grammar, 7 of 10<meter max="10" value="7"></meter></label>
+ </section>
+ <section class="sheet"><h2>Fix these to raise your score</h2>
+  <ol class="fix-list">
+   <li>Add numbers to project results, such as users served or time saved. <b>+8</b></li>
+   <li>Use the job’s own keywords in your summary and skills. <b>+6</b></li>
+   <li>Change the two-column layout to a single column. <b>+4</b></li>
+  </ol>
+ </section>
+ <section class="sheet"><h2>Missing skills</h2>
+  <ul class="chip-rack"><li>REST APIs</li><li>PostgreSQL</li><li>Docker</li><li>Unit testing</li></ul>
+ </section>
+ <section class="sheet"><h2>Roles that suit you</h2>
+  <label class="meter-row">Django Developer, 84%<meter max="100" value="84"></meter></label>
+  <label class="meter-row">Backend Developer, 76%<meter max="100" value="76"></meter></label>
+  <label class="meter-row">Full Stack Developer, 63%<meter max="100" value="63"></meter></label>
+ </section>
+ <section class="sheet"><h2>Spelling mistakes</h2>
+  <table><tr><th>Found</th><th>Use instead</th><th>Section</th></tr>
+   <tr><td><del>Developement</del></td><td>Development</td><td>Summary</td></tr>
+   <tr><td><del>Managment</del></td><td>Management</td><td>Experience</td></tr>
+  </table>
+ </section>
+ <section class="sheet"><h2>Other suggestions</h2>
+  <ul><li>Add your GitHub and LinkedIn links at the top.</li><li>Keep it to one page if you are a fresher.</li></ul>
+ </section>
+</div>
+</main>
+<script src="js/app.js"></script>
+</body>
+</html>

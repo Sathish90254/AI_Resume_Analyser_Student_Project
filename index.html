@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Log in | ResumeLens</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Figtree:wght@400;600&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="auth-shell">
+<main class="stage">
+<section class="auth-hero">
+ <p class="brand-mark">ResumeLens</p>
+ <h1>See your resume the way the screening software does.</h1>
+ <p>Get a score out of 100, the fixes that raise it, and the roles you fit.</p>
+</section>
+<section class="auth-panel">
+ <div class="tab-switch">
+  <button type="button" data-tab="login" aria-pressed="true">Log in</button>
+  <button type="button" data-tab="register" aria-pressed="false">Create account</button>
+ </div>
+ <form class="form-grid" data-pane="login" data-next="upload.html">
+  <label>Email<input type="email" name="email" required></label>
+  <label>Password<input type="password" name="password" required></label>
+  <button class="action-solid">Log in</button>
+ </form>
+ <form class="form-grid" data-pane="register" data-next="upload.html" hidden>
+  <label>Full name<input name="full_name" required></label>
+  <label>Email<input type="email" name="email" required></label>
+  <label>Password<input type="password" name="password1" minlength="8" required></label>
+  <label>Confirm password<input type="password" name="password2" minlength="8" required></label>
+  <button class="action-solid">Create account</button>
+ </form>
+</section>
+</main>
+<script src="js/app.js"></script>
+</body>
+</html>
